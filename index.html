@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MetaFract Labs</title>
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    width: 100%;
+    background: rgba(10,25,47,0.95);
+    color: white;
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+nav a:hover { color: #64ffda; }
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('factory.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 0 60px;
+}
+
+.hero-text { max-width: 600px; }
+
+.hero h1 { font-size: 50px; }
+
+/* BUTTON */
+.btn {
+    background: #64ffda;
+    padding: 12px 25px;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* SECTION */
+.section { padding: 80px 60px; }
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    color: #0a192f;
+}
+
+.card:hover { transform: translateY(-6px); }
+
+.card ul {
+    padding-left: 18px;
+}
+
+.card li {
+    margin-bottom: 6px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    background: #172a45;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+/* DARK */
+.dark {
+    background: #0a192f;
+    color: white;
+}
+
+.dark .card {
+    background: white;
+    color: #0a192f;
+}
+
+/* IMAGE */
+.image-section {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #0a192f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>MetaFract Labs</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Failure Analysis for MSMEs</h1>
+        <p>Fast, affordable metallurgical testing solutions for Punjab industries.</p>
+        <br>
+        <a href="#contact" class="btn">Request Analysis</a>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div><h2>24–72 hr</h2><p>Turnaround</p></div>
+    <div><h2>40%</h2><p>Cost Savings</p></div>
+    <div><h2>50%+</h2><p>Failure Reduction</p></div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section">
+    <h2>Problem We Solve</h2>
+    <p>
+        Engineering MSMEs face repeated failures due to lack of affordable testing labs.
+        Each failure can cost ₹1–5 lakh and delay production. Many rely on distant labs,
+        increasing logistics cost and downtime.
+    </p>
+</section>
+
+<!-- SOLUTION -->
+<section class="section image-section">
+    <img src="machine.jpg">
+    <div>
+        <h2>Our Solution</h2>
+        <p>
+            MetaFract Labs provides fast, local metallurgical testing in Ludhiana.
+            We identify root causes and help industries prevent recurring failures.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section dark">
+    <h2>Our Services</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Material Testing</h3>
+            <ul>
+                <li>Mechanical Testing</li>
+                <li>Chemical Analysis</li>
+                <li>Hardness Testing</li>
+                <li>Tensile Testing</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Failure Analysis</h3>
+            <ul>
+                <li>Root Cause Analysis</li>
+                <li>Fracture Study</li>
+                <li>Microstructure Analysis</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>NDT Testing</h3>
+            <ul>
+                <li>Ultrasonic Testing</li>
+                <li>Crack Detection</li>
+                <li>Internal Defects</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Preventive Audits</h3>
+            <ul>
+                <li>Process Review</li>
+                <li>Material Checks</li>
+                <li>Supplier Quality</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- CASE STUDY -->
+<section class="section">
+    <h2>Case Study</h2>
+
+    <div class="card" style="max-width:700px;">
+        <h3>Crankshaft Failure Analysis</h3>
+
+        <p><strong>Problem:</strong> Repeated failures causing production loss.</p>
+
+        <p><strong>Investigation:</strong></p>
+        <ul>
+            <li>Metallographic Analysis</li>
+            <li>Hardness Testing</li>
+            <li>Microstructure Examination</li>
+        </ul>
+
+        <p><strong>Root Cause:</strong> Improper heat treatment.</p>
+
+        <p><strong>Impact:</strong></p>
+        <ul>
+            <li>Saved ₹2,00,000</li>
+            <li>Reduced failures</li>
+            <li>Improved lifespan</li>
+        </ul>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="section dark">
+    <h2>Pricing</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Basic Testing</h3>
+            <p>₹5,000 – ₹15,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Failure Analysis</h3>
+            <p>₹15,000 – ₹50,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Subscription</h3>
+            <p>Custom pricing with priority support</p>
+        </div>
+    </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="section">
+    <h2>Download Sample Report</h2>
+    <p>View a real metallurgical failure analysis report.</p>
+
+    <a href="metafract_sample_report.pdf" class="btn" download>
+        Download PDF
+    </a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section dark">
+    <h2>Contact Us</h2>
+    <p>Email: info@metafractlabs.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>Location: Ludhiana, Punjab</p>
+</section>
+
+<footer>
+    <p>© 2026 MetaFract Labs</p>
+</footer>
+
+</body>
+</html>
